@@ -12,7 +12,7 @@ export const translations = {
     hero_title: 'Ganesh',
     hero_title2: 'Mangoes',
     hero_sub: "Nellore's Finest, Delivered Fresh to Your Doorstep.",
-    hero_cta: '📱 Order on WhatsApp',
+    hero_cta: 'Order on WhatsApp',
     hero_cta2: 'Explore Varieties',
 
     // Varieties
@@ -21,7 +21,7 @@ export const translations = {
     varieties_sub: 'Curated from the finest orchards of Andhra Pradesh, ensuring peak ripeness and authentic flavor.',
     qty_label: 'Quantity',
     total_label: 'Total',
-    order_btn: '📱 Order on WhatsApp',
+    order_btn: 'Order on WhatsApp',
     in_season: 'In Season!',
     coming_soon: 'Coming Soon',
     taste_sweetness: 'Sweetness',
@@ -70,7 +70,7 @@ export const translations = {
     about_p1: 'Hi! I\'m Tharun Kumar, and for generations our family has been growing the finest mangoes in Nellore. Each mango is handpicked with care, ensuring you receive only the best quality.',
     about_p2: 'Your satisfaction is my personal promise. When you order from Ganesh Mangoes, you\'re not just buying fruit — you\'re connecting with our heritage.',
     about_quote: '"Every mango we ship is a piece of our heritage."',
-    about_whatsapp: '💬 WhatsApp Me',
+    about_whatsapp: 'WhatsApp Me',
 
     // Reviews
     reviews_title: 'What Our Customers Say',
@@ -96,7 +96,7 @@ export const translations = {
     // Contact
     contact_title: 'Get in Touch',
     contact_sub: 'Have questions? Want to place a bulk order? Reach out directly!',
-    contact_wa: '💬 Chat on WhatsApp',
+    contact_wa: 'Chat on WhatsApp',
     contact_maps: '📍 View on Google Maps',
 
     // Footer
@@ -118,7 +118,7 @@ export const translations = {
     hero_title: 'గణేష్',
     hero_title2: 'మామిడి',
     hero_sub: 'నెల్లూరు యొక్క అత్యుత్తమ, తాజాగా మీ ద్వారం వరకు.',
-    hero_cta: '📱 WhatsApp లో ఆర్డర్ చేయండి',
+    hero_cta: 'WhatsApp లో ఆర్డర్ చేయండి',
     hero_cta2: 'రకాలు చూడండి',
 
     // Varieties
@@ -127,7 +127,7 @@ export const translations = {
     varieties_sub: 'ఆంధ్రప్రదేశ్ యొక్క అత్యుత్తమ తోటల నుండి ఎంచుకున్నవి.',
     qty_label: 'పరిమాణం',
     total_label: 'మొత్తం',
-    order_btn: '📱 WhatsApp లో ఆర్డర్ చేయండి',
+    order_btn: 'WhatsApp లో ఆర్డర్ చేయండి',
     in_season: 'సీజన్ లో ఉంది!',
     coming_soon: 'త్వరలో వస్తుంది',
     taste_sweetness: 'తీపి',
@@ -176,7 +176,7 @@ export const translations = {
     about_p1: 'నమస్కారం! నేను తరుణ్ కుమార్. మా కుటుంబం తరతరాలుగా నెల్లూరులో అత్యుత్తమ మామిడి పండ్లు పండిస్తోంది. ప్రతి మామిడి శ్రద్ధగా చేతితో తీయబడుతుంది.',
     about_p2: 'మీ సంతృప్తి నా వ్యక్తిగత హామీ. గణేష్ మామిడి నుండి ఆర్డర్ చేసినప్పుడు, మీరు మా వారసత్వంతో అనుసంధానమవుతారు.',
     about_quote: '"మేము పంపే ప్రతి మామిడి మా వారసత్వంలో ఒక భాగం."',
-    about_whatsapp: '💬 WhatsApp లో మాట్లాడండి',
+    about_whatsapp: 'WhatsApp లో మాట్లాడండి',
 
     // Reviews
     reviews_title: 'మా కస్టమర్లు ఏమి చెప్తారు',
@@ -202,7 +202,7 @@ export const translations = {
     // Contact
     contact_title: 'సంప్రదించండి',
     contact_sub: 'సందేహాలు ఉన్నాయా? బల్క్ ఆర్డర్ వేయాలా? నేరుగా సంప్రదించండి!',
-    contact_wa: '💬 WhatsApp లో మాట్లాడండి',
+    contact_wa: 'WhatsApp లో మాట్లాడండి',
     contact_maps: '📍 Google Maps లో చూడండి',
 
     // Footer

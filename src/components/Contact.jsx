@@ -30,8 +30,8 @@ const Contact = () => {
         <div className="contact-box">
           {/* Proprietor Avatar */}
           <img
-            src="/tharun_proprietor.png"
-            alt="Tharun Kumar SV"
+            src="/ganesh_profile.jpg"
+            alt="Ganesh Mangoes"
             style={{
               width: '80px', height: '80px', borderRadius: '50%',
               objectFit: 'cover', border: '3px solid var(--mango-gold)',

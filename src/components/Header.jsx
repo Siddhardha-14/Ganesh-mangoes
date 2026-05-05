@@ -20,6 +20,10 @@ const Header = () => {
 
   const closeDrawer = () => setDrawerOpen(false);
 
+  const toggleLang = () => {
+    setLang(lang === 'en' ? 'te' : 'en');
+  };
+
   return (
     <>
       <header style={{
@@ -67,6 +71,32 @@ const Header = () => {
 
           {/* Right Side */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+            {/* Language Toggle */}
+            <div className="lang-toggle" style={{
+              background: scrolled ? 'rgba(255,255,255,0.6)' : 'rgba(255,255,255,0.15)',
+              border: scrolled ? '1px solid rgba(133,84,0,0.2)' : '1px solid rgba(255,255,255,0.3)',
+            }}>
+              <button
+                className={`lang-btn${lang === 'en' ? ' active' : ''}`}
+                onClick={() => setLang('en')}
+                style={{
+                  color: lang === 'en' ? 'white' : (scrolled ? 'var(--on-surface-variant)' : 'rgba(255,255,255,0.85)'),
+                }}
+              >
+                EN
+              </button>
+              <button
+                className={`lang-btn${lang === 'te' ? ' active' : ''}`}
+                onClick={() => setLang('te')}
+                style={{
+                  fontFamily: 'var(--font-telugu)',
+                  color: lang === 'te' ? 'white' : (scrolled ? 'var(--on-surface-variant)' : 'rgba(255,255,255,0.85)'),
+                }}
+              >
+                తె
+              </button>
+            </div>
+
             {/* Phone */}
             <a href="tel:+919100650600" className="desktop-only" style={{
               fontFamily: 'var(--font-poppins)', fontSize: '13px', fontWeight: 600,
@@ -76,8 +106,6 @@ const Header = () => {
             }}>
               📞 9100650600
             </a>
-
-
 
             {/* Desktop CTA */}
             <a href="#varieties" className="btn btn-primary desktop-only" style={{ padding: '10px 20px', fontSize: '13px' }}>
@@ -105,6 +133,36 @@ const Header = () => {
       {/* Mobile Drawer */}
       <div className={`mobile-drawer${drawerOpen ? ' open' : ''}`}>
         <button className="drawer-close" onClick={closeDrawer} aria-label="Close menu">✕</button>
+        
+        {/* Mobile Language Toggle */}
+        <div style={{ 
+          display: 'flex', alignItems: 'center', gap: '8px', 
+          marginBottom: '16px', paddingBottom: '16px',
+          borderBottom: '1px solid #f0e8d5',
+        }}>
+          <span style={{ 
+            fontFamily: 'var(--font-poppins)', fontSize: '12px', fontWeight: 600, 
+            color: 'var(--soft-gray)', textTransform: 'uppercase', letterSpacing: '0.08em',
+          }}>
+            Language:
+          </span>
+          <div className="lang-toggle">
+            <button
+              className={`lang-btn${lang === 'en' ? ' active' : ''}`}
+              onClick={() => setLang('en')}
+            >
+              English
+            </button>
+            <button
+              className={`lang-btn${lang === 'te' ? ' active' : ''}`}
+              onClick={() => setLang('te')}
+              style={{ fontFamily: 'var(--font-telugu)' }}
+            >
+              తెలుగు
+            </button>
+          </div>
+        </div>
+
         {navLinks.map(link => (
           <a key={link.href} href={link.href} className="drawer-link" onClick={closeDrawer}>
             {link.label}

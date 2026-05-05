@@ -7,7 +7,7 @@ const products = [
   {
     id: 'baginapalli',
     image: '/banganapalli_mango_1776446477736.png',
-    pricePerKg: 150,
+    pricePerKg: 60,
     sweetness: 5,
     inSeason: true,
     nameKey: 'p1_name', teKey: 'p1_te', descKey: 'p1_desc', fiberKey: 'p1_fiber', bestKey: 'p1_best',
@@ -15,7 +15,7 @@ const products = [
   {
     id: 'vulavapadu',
     image: '/vulavapadu_mango_1776446460354.png',
-    pricePerKg: 120,
+    pricePerKg: 70,
     sweetness: 4,
     inSeason: true,
     nameKey: 'p2_name', teKey: 'p2_te', descKey: 'p2_desc', fiberKey: 'p2_fiber', bestKey: 'p2_best',
@@ -23,7 +23,7 @@ const products = [
   {
     id: 'rasalu',
     image: '/rasalu_mango.png',
-    pricePerKg: 130,
+    pricePerKg: 70,
     sweetness: 4,
     inSeason: true,
     nameKey: 'p3_name', teKey: 'p3_te', descKey: 'p3_desc', fiberKey: 'p3_fiber', bestKey: 'p3_best',
@@ -31,7 +31,7 @@ const products = [
   {
     id: 'green',
     image: '/green_mango.png',
-    pricePerKg: 100,
+    pricePerKg: 70,
     sweetness: 2,
     inSeason: true,
     nameKey: 'p4_name', teKey: 'p4_te', descKey: 'p4_desc', fiberKey: 'p4_fiber', bestKey: 'p4_best',

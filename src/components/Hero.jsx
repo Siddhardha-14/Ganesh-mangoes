@@ -160,7 +160,7 @@ const Hero = () => {
           Starting from
         </div>
         <div style={{ fontFamily: 'var(--font-display)', fontSize: '2.4rem', fontWeight: 800, color: 'var(--mango-gold)', lineHeight: 1 }}>
-          ₹100
+          ₹60
           <span style={{ fontSize: '1rem', fontWeight: 500, color: 'rgba(255,255,255,0.7)', marginLeft: '4px' }}>/kg</span>
         </div>
         <div style={{ marginTop: '12px', fontSize: '12px', color: 'rgba(255,255,255,0.75)', fontFamily: 'var(--font-poppins)' }}>

@@ -22,8 +22,8 @@ const About = () => {
           {/* Image Side */}
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '24px' }}>
             <img
-              src="/tharun_proprietor.png"
-              alt="Tharun Kumar SV — Proprietor, Ganesh Mangoes"
+              src="/ganesh_profile.jpg"
+              alt="Ganesh Mangoes"
               className="about-image"
             />
             <div style={{ textAlign: 'center' }}>
